@@ -91,3 +91,8 @@ Bangalore_Boyz/
 | [`docs/CURRENT_STATE.md`](./docs/CURRENT_STATE.md) | Live status, module walkthrough, verification results |
 | [`docs/DECISIONS.md`](./docs/DECISIONS.md) | Architectural Decision Records (ADRs) |
 | [`docs/DEVELOPMENT.md`](./docs/DEVELOPMENT.md) | Onboarding & environment setup |
+
+## Repository references
+
+- [docs/CURRENT_STATE.md](docs/CURRENT_STATE.md)
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
